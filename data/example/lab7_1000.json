@@ -1,0 +1,16 @@
+{
+  "label": "LAB 7 — jeu pédagogique de 1 000 références",
+  "kind": "pedagogical",
+  "identified": 1000,
+  "duplicates_removed": 220,
+  "other_removed_before_screening": 0,
+  "records_screened": 780,
+  "records_excluded": 550,
+  "reports_sought": 230,
+  "reports_not_retrieved": 10,
+  "reports_assessed": 220,
+  "reports_excluded": 160,
+  "reports_included": 60,
+  "studies_included": 60,
+  "study_count_note": "Hypothèse pédagogique : chaque rapport retenu représente une étude distincte. Les 160 exclusions sont des effectifs agrégés du sujet, sans liste de 160 DOI."
+}
