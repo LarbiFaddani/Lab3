@@ -1,0 +1,23 @@
+name: LAB3 - Tests et audit
+on:
+  push:
+  pull_request:
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Validation des requêtes
+        run: python -m lab3 validate
+      - name: Vérification des tests unitaires
+        run: python -m unittest discover -s tests -v
+      - name: Audit du journal
+        run: python -m lab3 audit
+      - name: Vérification de la génération
+        run: python -m lab3 export-queries --out /tmp/lab3-generated

@@ -1,0 +1,222 @@
+{
+  "blockchain_fl": {
+    "title": "Blockchain-Enabled Trustworthy Federated Learning for Secure and Privacy-Preserving Collaborative AI",
+    "question": "How can blockchain and distributed ledger technologies enhance security, privacy, and trustworthiness in federated learning-based collaborative AI systems?",
+    "concepts": [
+      {
+        "id": "C1",
+        "name": "Blockchain et DLT",
+        "definition": "Technologies de registre distribué facilitant notamment intégrité, auditabilité et traçabilité.",
+        "variants": [
+          "blockchain",
+          "block-chain",
+          "distributed ledger",
+          "distributed ledger technology",
+          "blockchain technology",
+          "DLT"
+        ],
+        "wide": [
+          "blockchain",
+          "block-chain",
+          "distributed ledger",
+          "distributed ledger technology",
+          "DLT"
+        ],
+        "medium": [
+          "blockchain",
+          "distributed ledger",
+          "distributed ledger technology"
+        ],
+        "narrow": [
+          "blockchain"
+        ]
+      },
+      {
+        "id": "C2",
+        "name": "Federated Learning",
+        "definition": "Apprentissage collaboratif de modèles sans centralisation systématique des données brutes.",
+        "variants": [
+          "federated learning",
+          "federated machine learning",
+          "federated deep learning",
+          "decentralized federated learning",
+          "decentralised federated learning",
+          "collaborative learning",
+          "FL",
+          "FML",
+          "DFL"
+        ],
+        "wide": [
+          "federated learning",
+          "federated machine learning",
+          "federated deep learning",
+          "decentralized federated learning",
+          "decentralised federated learning",
+          "collaborative learning"
+        ],
+        "medium": [
+          "federated learning",
+          "federated machine learning",
+          "federated deep learning"
+        ],
+        "narrow": [
+          "federated learning"
+        ]
+      },
+      {
+        "id": "C3",
+        "name": "Security, Privacy et Trust",
+        "definition": "Propriétés visées : sécurité, confidentialité, robustesse, intégrité et confiance.",
+        "variants": [
+          "security",
+          "secure",
+          "privacy",
+          "privacy-preserving",
+          "trust",
+          "trustworthiness",
+          "trustworthy",
+          "robustness",
+          "data integrity",
+          "secure aggregation",
+          "poisoning attack",
+          "differential privacy",
+          "PPFL",
+          "DP"
+        ],
+        "wide": [
+          "security",
+          "secure",
+          "privacy",
+          "privacy-preserving",
+          "trust",
+          "trustworthiness",
+          "trustworthy",
+          "robustness",
+          "data integrity",
+          "secure aggregation",
+          "poisoning attack",
+          "differential privacy"
+        ],
+        "medium": [
+          "security",
+          "secure",
+          "privacy",
+          "privacy-preserving",
+          "trust",
+          "trustworthiness",
+          "robustness",
+          "secure aggregation",
+          "poisoning attack"
+        ],
+        "narrow": [
+          "security",
+          "privacy",
+          "trust"
+        ]
+      }
+    ],
+    "original": {
+      "C1": [
+        "blockchain",
+        "distributed ledger"
+      ],
+      "C2": [
+        "federated learning",
+        "federated machine learning"
+      ],
+      "C3": [
+        "security",
+        "privacy",
+        "trust",
+        "data integrity",
+        "poisoning attack"
+      ]
+    }
+  },
+  "android_example": {
+    "title": "Détection des vulnérabilités Android par intelligence artificielle",
+    "question": "Comment identifier les vulnérabilités de sécurité Android par des méthodes d’intelligence artificielle ?",
+    "concepts": [
+      {
+        "id": "C1",
+        "name": "Plateforme Android",
+        "definition": "Système Android et applications mobiles associées.",
+        "variants": [
+          "Android",
+          "Android application",
+          "mobile application",
+          "Android app",
+          "Smartphone OS"
+        ],
+        "wide": [
+          "Android",
+          "Android application",
+          "mobile application"
+        ],
+        "medium": [
+          "Android",
+          "Android app"
+        ],
+        "narrow": [
+          "Android"
+        ]
+      },
+      {
+        "id": "C2",
+        "name": "Sécurité et vulnérabilités",
+        "definition": "Analyses de sécurité, vulnérabilités et malwares.",
+        "variants": [
+          "vulnerability detection",
+          "security analysis",
+          "malware detection",
+          "vulnerability",
+          "malware",
+          "security",
+          "static analysis"
+        ],
+        "wide": [
+          "vulnerability detection",
+          "security analysis",
+          "malware detection"
+        ],
+        "medium": [
+          "vulnerability",
+          "malware",
+          "security"
+        ],
+        "narrow": [
+          "vulnerability",
+          "malware"
+        ]
+      },
+      {
+        "id": "C3",
+        "name": "Intelligence artificielle",
+        "definition": "IA et méthodes d’apprentissage automatique.",
+        "variants": [
+          "machine learning",
+          "deep learning",
+          "artificial intelligence",
+          "AI",
+          "neural networks",
+          "ML",
+          "DL"
+        ],
+        "wide": [
+          "machine learning",
+          "deep learning",
+          "artificial intelligence"
+        ],
+        "medium": [
+          "machine learning",
+          "deep learning",
+          "AI"
+        ],
+        "narrow": [
+          "machine learning",
+          "deep learning"
+        ]
+      }
+    ]
+  }
+}

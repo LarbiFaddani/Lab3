@@ -1,0 +1,5 @@
+(Android OR "Android application" OR "mobile application")
+AND
+("vulnerability detection" OR "security analysis" OR "malware detection")
+AND
+("machine learning" OR "deep learning" OR "artificial intelligence")

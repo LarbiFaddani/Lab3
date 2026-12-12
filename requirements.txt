@@ -1,1 +1,1 @@
-matplotlib>=3.8,<4
+# Bibliothèque standard Python uniquement ; aucune dépendance externe pour les scripts et tests.

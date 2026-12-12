@@ -1,0 +1,7 @@
+TS=(
+  (blockchain)
+  AND
+  ("federated learning")
+  AND
+  (security OR privacy OR trust)
+)

@@ -1,0 +1,7 @@
+TITLE-ABS-KEY(
+  ("blockchain" OR "distributed ledger")
+  AND
+  ("federated learning" OR "federated machine learning")
+  AND
+  ("security" OR "privacy" OR "trust" OR "data integrity" OR "poisoning attack")
+)

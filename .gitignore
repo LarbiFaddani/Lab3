@@ -6,8 +6,5 @@ venv/
 .env
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
-coverage.xml
-.coverage
-htmlcov/
+# Exports scientifiques potentiellement volumineux ou non distribuables
+# Ne pas partager les exports bibliographiques soumis à une licence sans autorisation.
